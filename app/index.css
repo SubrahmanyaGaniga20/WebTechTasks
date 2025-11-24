@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.nav-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    height: 75px;
+    color: white;
+
+}
+.right{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 30%;
+    
+    
+}
+a{
+  color: white;  
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+a:hover{
+    color: rgb(156, 66, 66);
+}
+.banner{
+    height: 520px;
+    background-color: #DDDDDD;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.banner h1{
+    margin: 5px;
+}
+.banner p{
+    font-size: 20px;
+    margin: 5px;
+}
+.banner button{
+    height: 40px;
+    margin: 10px;
+   padding: 10px;
+    background-color: black;
+    color: white;
+    border-radius:8px;
+    width: 120px;
+    font-size: 15px;
+    border: none;   
+}
+button:hover{
+    background-color: orange;
+    color: black;
+}
+.categories,.categories1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+.categories img{
+    height: 250px;
+    width: 250px;
+    background-color: orange;
+    box-shadow: 0 0 5px black;
+    border-radius: 10px;
+    margin: 50px;
+    border: none;
+}
+.categories1 img{
+     height: 250px;
+    width: 250px;
+    background-color: orange;
+    box-shadow: 0 0 10px black;
+    border-radius: 10px;
+    margin: 50px;
+     border: none;
+}
+
+.offers{
+    height: 300px;
+    background-color: orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.customer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.customer div{
+    height: 300px;
+    width: 400px;
+    background-color: #DDDDDD;
+    margin: 40px;
+    box-shadow: 0 0 5px white;
+    border-radius: 10px;
+     box-shadow: 0 5px 10px black;
+   margin-top: 20px;
+   border-radius: 15px;
+}
+.a{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.subscribe{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #DDDDDD;
+    height: 300px;
+    flex-direction: column;
+}
+.subscribe input{
+    padding-left: 25px;
+    padding-top: 10px;
+    padding-right: 25px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+}
+.subscribe button{
+   margin: 10px;
+   padding-left: 25px ;
+   padding-right: 25px;
+   padding-top: 10px;
+   padding-bottom: 10px;
+   border-radius: 10px;
+   background-color: black;
+   color: white;
+}
+.shopease{
+    display: flex;
+    background-color: black;
+    height: 300px;
+    color: white;
+    justify-content: space-evenly;
+}
+.left1{
+  
+    height: 250px;
+    width: 300px;
+    margin-top: 5px;
+    margin-left: 0px;
+    margin-bottom: 5px;
+    margin-right: 5px;
+    padding: 0;
+    display: flex;
+    
+    justify-content: center;
+   flex-direction: column;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+        display: flex;
+        height: 600px;
+        }
+        .ball{
+           
+        }
+        .ball1{
+            height: 100px;
+            width: 80px;
+            
+          
+        }
+        .ball2{
+            margin-left: 80px;
+            height: 200px;
+            width: 200px;     
+            border: 1px solid;
+            border-radius: 50%; 
+            background-color: blue; 
+            animation: change2 2s ease infinite;
+
+        }
+        .ball2 img{
+            
+        }
+        @keyframes change2 {
+            
+            0%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(400px);
+            }
+            100%{
+                transform: translateY(0);
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="ball">
+    <div class="ball1">
+        <img src="./download.jpeg" alt="">
+    </div>
+    <div class="ball2">
+       
+    </div>
+    </div>
+</body>
+</html>
